@@ -1,8 +1,23 @@
 import React from 'react'
+import Vedio from '../components/home/Vedio'
+import HomeHeroText from '../components/home/HomeHeroText'
+import HomeBottomText from '../components/home/HomeBottomText'
 
 const Home = () => {
   return (
-    <div>Home</div>
+    <div>
+      <div className="h-screen w-screen fixed">
+      <Vedio/>
+      </div>
+      <div className='h-screen w-screen relative  flex-col'>
+        <HomeHeroText/>
+        <HomeBottomText/>
+
+      </div>
+        
+      </div>
+
+   
   )
 }
 
