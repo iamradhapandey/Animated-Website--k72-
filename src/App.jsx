@@ -6,7 +6,7 @@ import Angency from "./pages/Angency";
 
 const App = () => {
   return (
-    <div className="text-9xl text-amber-300">
+    <div className="text-9xl text-white">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/project" element={<Project />} />

@@ -6,7 +6,7 @@ import HomeBottomText from '../components/home/HomeBottomText'
 const Home = () => {
   return (
     <div>
-      <div className="h-screen w-screen fixed">
+      <div className="h-screen w-screen fixed ">
       <Vedio/>
       </div>
       <div className='h-screen w-screen relative  flex-col'>
