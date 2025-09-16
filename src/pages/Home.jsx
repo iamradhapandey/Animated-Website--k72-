@@ -9,7 +9,7 @@ const Home = () => {
       <div className="h-screen w-screen fixed ">
       <Vedio/>
       </div>
-      <div className='h-screen w-screen relative  flex-col'>
+      <div className='h-screen w-screen relative  flex flex-col justify-between'>
         <HomeHeroText/>
         <HomeBottomText/>
 
