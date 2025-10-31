@@ -2,16 +2,15 @@ import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import Project from "./pages/Project";
-import Angency from "./pages/Angency";
-
+import Agency from "./pages/Agency";
 const App = () => {
   return (
-    <div className="text-9xl text-white">
+    <div className="text-9xl text-white ">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/project" element={<Project />} />
-        <Route path="/angency" element={<Angency />} />
-      </Routes>
+        <Route path="/agency" element={<Agency />} />
+        </Routes>
     </div>
   );
 };
